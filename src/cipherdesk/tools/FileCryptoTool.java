@@ -45,7 +45,7 @@ public class FileCryptoTool extends BaseTool {
     }
 
     @Override
-    public void validate(ToolInput input) throws ToolException {
+    protected void validate(ToolInput input) throws ToolException {
         String option = input.getOption();
         if (option == null || !(option.equals("ENCRYPT") || option.equals("DECRYPT"))) {
             throw new InvalidInputException("Choose Encrypt or Decrypt.");
@@ -65,7 +65,7 @@ public class FileCryptoTool extends BaseTool {
     }
 
     @Override
-    public ToolResult execute(ToolInput input) throws ToolException {
+    protected ToolResult execute(ToolInput input) throws ToolException {
         File source = new File(input.getFilePath());
         char[] password = input.getPassword().toCharArray();
         try {
