@@ -31,8 +31,8 @@ java -cp out cipherdesk.Main
 
 ## Team PrintOOPS
 - Sanvi Jannumahanti
+- Gargi Rajaram Gode
 - Sai Sathvik Venigalla
 - Mohammed Masiuddin
-- Gargi Rajaram Gode
 
 Course: Object Oriented Programming (CS F213), BITS Pilani Dubai Campus
